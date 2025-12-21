@@ -30,6 +30,28 @@
 - 🧿 [MonsterDex SOTN](https://github.com/Karl0s83/Castlevaniasotn) — Retro-style enemy encyclopedia for the game *Castlevania: Symphony of the Night*.
 - 🎲 **AI D&D Narrator** — A wild experiment for AI Dungeon Master
 - 🐍 **Python Snippets** — Daily automations and helpful tools
+  
+---
+
+### 🎬 Featured Project — Video Editor Landing Page
+
+**Live Demo:** https://karl0s83.github.io/LandingPageVideoEditor/  
+
+A **professional landing page demo** for a video editing service, built using **HTML, CSS, and JavaScript**.  
+Designed to showcase creative video work, highlight featured projects, and capture client leads with a clear visual hierarchy and responsive layout. :contentReference[oaicite:1]{index=1}
+
+**What it includes**
+- 📸 Hero section with featured visuals
+- 🎥 Projects showcase gallery
+- 📩 Contact form section
+- 📱 Fully responsive and interactive UI
+- 🛠️ Hand‑coded frontend (no templates)
+
+**Project Type**
+- 🧪 Client demo / Proof of Concept  
+- 🔒 Client details intentionally omitted
+
+🔗 [View repository →](https://github.com/Karl0s83/LandingPageVideoEditor)
 
 ---
 
