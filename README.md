@@ -4,6 +4,12 @@
   🎨 Blending code, design, and a bit of madness with purpose
 </p>
 
+<p align="center">
+  <a href="https://karlosescribano.com" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-karlosescribano.com-0078D4?style=for-the-badge&logoColor=white" alt="Website" />
+  </a>
+</p>
+
 ---
 
 ### 🧠 About Me
@@ -24,43 +30,35 @@
 
 ---
 
-### 🎬 Featured Project — Video Editor Landing Page
+### ✅ Completed Projects / Proyectos Terminados
 
-**Live Demo:** [View Online](https://karl0s83.github.io/LandingPageVideoEditor/)  
+#### 💼 [Portfolio v2.0](https://github.com/Karl0s83/portfolio_v2.0)
+Mi escaparate personal donde muestro quién soy y qué puedo hacer. Diseñado para ser visual, profesional y directo.
+> ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=flat&logo=javascript&logoColor=black)
 
-A **professional landing page demo** for a video editing service, built using **HTML, CSS, and JavaScript**.  
-Designed to showcase creative video work, highlight featured projects, and capture client leads with a clear visual hierarchy and responsive layout.
+#### 📂 [Organize Downloads](https://github.com/Karl0s83/organize_downloads)
+Un script de automatización para Windows (Batch) que mantiene tu carpeta de descargas impecable, moviendo cada archivo a su lugar según su tipo.
+> ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white) ![Shell Script](https://img.shields.io/badge/Shell_Script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white)
 
-**What it includes**
-- 📸 Hero section with featured visuals
-- 🎥 Projects showcase gallery
-- 📩 Contact form section
-- 📱 Fully responsive and interactive UI
-- 🛠️ Hand‑coded frontend (no templates)
-
-**Project Type**
-- 🧪 Client demo / Proof of Concept  
-- 🔒 Client details intentionally omitted
-
-![tech](https://img.shields.io/badge/tech-html%20%7C%20css%20%7C%20javascript-orange)
-🔗 [View Repository →](https://github.com/Karl0s83/LandingPageVideoEditor)
+#### 🎬 [Video Editor Landing Page](https://github.com/Karl0s83/LandingPageVideoEditor)
+**[Live Demo](https://karl0s83.github.io/LandingPageVideoEditor/)** | Professional landing page para servicios de edición de vídeo.
+> ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=flat&logo=javascript&logoColor=black)
 
 ---
 
 ### 🚧 Projects In Progress
 
-- 📂 [Organize Downloads](https://github.com/Karl0s83/organize_downloads) — A simple Windows batch script to automatically organize files in your Downloads folder by type.
 - 🧿 [MonsterDex SOTN](https://github.com/Karl0s83/Castlevaniasotn) — Retro-style enemy encyclopedia for the game *Castlevania: Symphony of the Night*.
-- 🎲 **AI D&D Narrator** — A wild experiment for AI Dungeon Master
-- 🐍 **Python Snippets** — Daily automations and helpful tools
+- 🎲 **AI D&D Narrator** — A wild experiment for AI Dungeon Master.
+- 🐍 **Python Snippets** — Daily automations and helpful tools.
 
 ---
 
 ### ✨ Fun Facts
 
-- 🤝 I love connecting with people — whether it's through code, ideas, or teamwork. I believe empathy and collaboration are key to building amazing things.
-- 🦉 Obsessed with owls
-- 🕹️ Retro games are my comfort zone
+- 🤝 I love connecting with people — whether it's through code, ideas, or teamwork.
+- 🦉 Obsessed with owls.
+- 🕹️ Retro games are my comfort zone.
 - 🧪 I might mix AI + RPG + storytelling into an app someday…
 
 ---
