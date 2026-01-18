@@ -30,18 +30,18 @@
 
 ---
 
-### ✅ Completed Projects / Proyectos Terminados
+### ✅ Completed Projects
 
 #### 💼 [Portfolio v2.0](https://github.com/Karl0s83/portfolio_v2.0)
-Mi escaparate personal donde muestro quién soy y qué puedo hacer. Diseñado para ser visual, profesional y directo.
+My personal showcase where I display who I am and what I can do. Designed to be visual, professional, and direct.
 > ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=flat&logo=javascript&logoColor=black)
 
 #### 📂 [Organize Downloads](https://github.com/Karl0s83/organize_downloads)
-Un script de automatización para Windows (Batch) que mantiene tu carpeta de descargas impecable, moviendo cada archivo a su lugar según su tipo.
+A Windows automation script (Batch) that keeps your downloads folder pristine by automatically moving files to their corresponding folders based on file type.
 > ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white) ![Shell Script](https://img.shields.io/badge/Shell_Script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white)
 
 #### 🎬 [Video Editor Landing Page](https://github.com/Karl0s83/LandingPageVideoEditor)
-**[Live Demo](https://karl0s83.github.io/LandingPageVideoEditor/)** | Professional landing page para servicios de edición de vídeo.
+**[Live Demo](https://karl0s83.github.io/LandingPageVideoEditor/)** | Professional landing page demo for video editing services.
 > ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=flat&logo=javascript&logoColor=black)
 
 ---
