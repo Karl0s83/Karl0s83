@@ -48,7 +48,7 @@ A Windows automation script (Batch) that keeps your downloads folder pristine by
 
 ### 🚧 Projects In Progress
 
-- 🧿 [MonsterDex SOTN](https://github.com/Karl0s83/Castlevaniasotn) — Retro-style enemy encyclopedia for the game *Castlevania: Symphony of the Night*.
+- 🧿 [MonsterDex SOTN](https://github.com/Karl0s83/castlevaniadex) — Retro-style enemy encyclopedia for the game *Castlevania: Symphony of the Night*.
 - 🎲 **AI D&D Narrator** — A wild experiment for AI Dungeon Master.
 - 🐍 **Python Snippets** — Daily automations and helpful tools.
 
