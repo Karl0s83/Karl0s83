@@ -77,6 +77,6 @@ I've been tinkering with computers ever since I took apart my first 486. After y
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&color=6366F1&center=true&vCenter=true&width=520&lines=Craftsman's+eye+for+UX+%E2%9C%A8;IT+Coordination+%C2%B7+Frontend+%C2%B7+Cloud+%F0%9F%9A%80;I+break+things%2C+build+them+better%2C+and+keep+learning." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=6366F1&center=true&vCenter=true&width=480&lines=%F0%9F%A7%99%E2%80%8D%E2%99%82%EF%B8%8F+The+best+way+to+predict+the+future;is+to+create+it+yourself." alt="Typing SVG" />
   </a>
 </p>
