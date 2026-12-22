@@ -1,12 +1,21 @@
-<h1 align="center">Hey, I'm Carlos 👋</h1>
+<h1 align="center">Hey, I'm Carlos Escribano 👋</h1>
 <p align="center">
-  🚀 Passionate about development, AI, and tech creativity<br>
-  🎨 Blending code, design, and a bit of madness with purpose
+  <strong>IT Coordinator · UI/UX & Frontend Developer</strong><br>
+  <em>From artisan glazing to IT systems & web interfaces — building practical, user-first tools with a craftsman's eye for detail.</em>
 </p>
 
 <p align="center">
   <a href="https://karlosescribano.com" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-karlosescribano.com-0078D4?style=for-the-badge&logoColor=white" alt="Website" />
+    <img src="https://img.shields.io/badge/🌐_Portfolio-karlosescribano.com-4F46E5?style=for-the-badge&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://nyxzero.com" target="_blank">
+    <img src="https://img.shields.io/badge/🌙_NYX_ZERO-nyxzero.com-111318?style=for-the-badge&logoColor=white" alt="NYX ZERO" />
+  </a>
+  <a href="https://www.linkedin.com/in/carlos-escribano-ti%C3%B1ena/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:estikarlos@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -14,64 +23,60 @@
 
 ### 🧠 About Me
 
-- 🎯 Constant explorer of new ideas and tech
-- 📦 I love prototyping useful (or absurdly creative) things
-- ⚙️ Self-taught developer in continuous learning
-- 🧰 Always automating and building personal tools
-- 🧪 Experimental projects with AI, games, and more
+I've been tinkering with computers ever since I took apart my first 486. After years of precision work and leadership in my family's artisan glazing workshop, I made the leap into my true calling: **technology, IT coordination, and interface design**.
+
+- 🎨 **Craftsman's eye for UX** — I focus on making technology clear, comfortable, and intuitive for the people who actually use it.
+- 🛠️ **IT & Problem Solving** — Methodical diagnostics, systems support, operational coordination, and automating repetitive workflows.
+- 🚀 **Always shipping & learning** — Currently deepening my skills in **React**, **Tailwind CSS**, and **AWS Serverless** while building real-world apps and internal tools.
+- 🌍 **Open to** remote/hybrid opportunities, freelance projects, and collaborating with great people.
+
+---
+
+### 🚀 Featured Projects
+
+#### 🌙 [NYX ZERO](https://nyxzero.com) — *Full-Stack · AWS Serverless*
+> **Real-time radar for 100%-off paid PC games** across Steam, Epic Games, GOG, itch.io, and IndieGala.
+> Automatically filters out Free-to-Play noise, supports **ES / EN / PT**, and runs fast with **zero cookies and zero ads**.
+>
+> ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![AWS Serverless](https://img.shields.io/badge/AWS_Serverless-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+
+<br>
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| 💼 **Personal Portfolio** | Trilingual (`ES` / `CA` / `EN`) portfolio with dark/light mode, spotlight UI effects, interactive achievements, and retro gaming easter eggs. | `React` · `Tailwind CSS` · `Vite` | [Live Site](https://karlosescribano.com) |
+| 🦇 **Castlevaniadex** | Interactive *Castlevania: Symphony of the Night* bestiary with real-time search, creature stats, elemental weaknesses, and item drop tables. | `JavaScript` · `HTML5` · `CSS3` | [Live Demo](https://karl0s83.github.io/castlevaniadex/) · [Code](https://github.com/Karl0s83/castlevaniadex) |
+| 📦 **Stock Control** *(In Progress)* | Internal CRM-style app designed around an alarm company coordinator's daily inventory workflow. Packaged as a standalone Windows executable. | `Python` · `Flask` · `SQLite` | *Internal tool* |
+| 🗺️ **Roquetes Turisme** | Official municipal tourism portal featuring interactive routes, events calendar, and multilingual support. | `WordPress` · `Divi` | [Live Site](https://roquetesturisme.cat) |
+| 📂 **Download Organizer** | Open-source automation script that sorts downloaded files by type into clean categorized subfolders. | `PowerShell` · `Bash` · `Automation` | [Code](https://github.com/Karl0s83/organize_downloads) |
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,php,git,github,vscode,linux,aws" />
+  <strong>Frontend & UI/UX</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=react,tailwind,js,html,css,figma,wordpress" alt="Frontend & UI/UX Stack" />
+</p>
+
+<p align="center">
+  <strong>Backend, Cloud & IT</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,vite,python,flask,sqlite,aws,linux,bash,powershell,git,github,vscode" alt="Backend, Cloud & IT Stack" />
 </p>
 
 ---
 
-### ✅ Completed Projects
+### ✨ Beyond the Code
 
-#### 💼 [Portfolio v2.0](https://github.com/Karl0s83/portfolio_v2.0)
-My personal showcase where I display who I am and what I can do. Designed to be visual, professional, and direct.
-> ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=flat&logo=javascript&logoColor=black)
-
-#### 📂 [Organize Downloads](https://github.com/Karl0s83/organize_downloads)
-A Windows automation script (Batch) that keeps your downloads folder pristine by automatically moving files to their corresponding folders based on file type.
-> ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white) ![Shell Script](https://img.shields.io/badge/Shell_Script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white)
-
-#### 🎬 [Video Editor Landing Page](https://github.com/Karl0s83/LandingPageVideoEditor)
-**[Live Demo](https://karl0s83.github.io/LandingPageVideoEditor/)** | Professional landing page demo for video editing services.
-> ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=flat&logo=javascript&logoColor=black)
-
----
-
-### 🚧 Projects In Progress
-
-- 🧿 [MonsterDex SOTN](https://github.com/Karl0s83/castlevaniadex) — Retro-style enemy encyclopedia for the game *Castlevania: Symphony of the Night*.
-- 🎲 **AI D&D Narrator** — A wild experiment for AI Dungeon Master.
-- 🐍 **Python Snippets** — Daily automations and helpful tools.
-
----
-
-### ✨ Fun Facts
-
-- 🤝 I love connecting with people — whether it's through code, ideas, or teamwork.
-- 🦉 Obsessed with owls.
-- 🕹️ Retro games are my comfort zone.
-- 🧪 I might mix AI + RPG + storytelling into an app someday…
-
----
-
-### 📫 Get in Touch
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-escribano-ti%C3%B1ena/)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:estikarlos@gmail.com)
-
-> 💡 *I break things, build them again, and learn in the process.*
+- 🕹️ **Retro gaming** is my comfort zone — especially *Castlevania: Symphony of the Night* (yes, there's a Save Room & Konami Code hidden in my portfolio).
+- 🦉 **Obsessed with owls** and clean nocturnal aesthetics.
+- 🧪 **Builder mindset** — I love turning everyday friction into small scripts, tools, or full web apps.
+- 🤝 **People-first** — Whether coordinating a team or designing an interface, clarity and empathy come first.
 
 ---
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=%F0%9F%A7%99%E2%80%8D%E2%99%82%EF%B8%8F+The+best+way+to+predict+the+future;+is+to+create+it+yourself." alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1200&color=6366F1&center=true&vCenter=true&width=520&lines=Craftsman's+eye+for+UX+%E2%9C%A8;IT+Coordination+%C2%B7+Frontend+%C2%B7+Cloud+%F0%9F%9A%80;I+break+things%2C+build+them+better%2C+and+keep+learning." alt="Typing SVG" />
+  </a>
 </p>
